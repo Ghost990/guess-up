@@ -11,7 +11,7 @@ const lowEnglishWords = pack.words.filter((word) => word.difficulty === "lowEngl
 
 describe("Low English Hungarian glosses", () => {
   it("covers every current Low English prompt exactly once", () => {
-    expect(lowEnglishWords).toHaveLength(180);
+    expect(lowEnglishWords).toHaveLength(300);
     expect(Object.keys(LOW_ENGLISH_HU_GLOSSES)).toHaveLength(lowEnglishWords.length);
 
     for (const word of lowEnglishWords) {

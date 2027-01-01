@@ -10,6 +10,7 @@ import { taskPackRegistry } from "@/content/packs";
 import type { Category, Difficulty, Language, Word, WordPack } from "@/types";
 import type { TaskPackManifest } from "@/types/packs";
 import { getRandomItem } from "./randomization";
+import { getWordKey } from "./wordHistory";
 
 const packs = {
   hu: hungarianPack,
@@ -61,7 +62,31 @@ interface PickWordOptions {
   difficulty: Difficulty;
   category: Category;
   packId?: string;
-  excludeIds?: string[];
+  /** Task IDs already used in the current game. */
+  excludeIds?: readonly string[];
+  /** Word keys played on this device, oldest first. See `wordHistory.ts`. */
+  recentWordKeys?: readonly string[];
+}
+
+/** Share of the least recently played tasks to draw from once every task has been played. */
+const RECYCLE_SHARE = 0.25;
+
+function pickFreshest(
+  candidates: Word[],
+  language: Language,
+  recentWordKeys: readonly string[],
+): Word {
+  const lastPlayedAt = new Map(recentWordKeys.map((key, index) => [key, index]));
+  const neverPlayed = candidates.filter(
+    (word) => !lastPlayedAt.has(getWordKey(language, word.text)),
+  );
+  if (neverPlayed.length > 0) return getRandomItem(neverPlayed);
+
+  const playedAt = (word: Word) => lastPlayedAt.get(getWordKey(language, word.text)) ?? -1;
+  const oldestFirst = [...candidates].sort((left, right) => playedAt(left) - playedAt(right));
+  return getRandomItem(
+    oldestFirst.slice(0, Math.max(1, Math.floor(oldestFirst.length * RECYCLE_SHARE))),
+  );
 }
 
 export function pickWord({
@@ -70,6 +95,7 @@ export function pickWord({
   category,
   packId = getDefaultPackId(language),
   excludeIds = [],
+  recentWordKeys = [],
 }: PickWordOptions): Word {
   const manifest = getTaskPackManifest(packId, language);
   if (!manifest.compatibility.difficulties.includes(difficulty)) {
@@ -83,13 +109,11 @@ export function pickWord({
   const matching = words.filter(
     (word) => word.difficulty === difficulty && word.categories.includes(category),
   );
-  const unused = matching.filter((word) => !excludeIds.includes(word.id));
-  const pool = unused.length > 0 ? unused : matching;
-  const selected = getRandomItem(pool);
-
-  if (!selected) {
+  if (matching.length === 0) {
     throw new Error(`No ${difficulty} ${category} tasks found for language "${language}".`);
   }
 
-  return selected;
+  const usedIds = new Set(excludeIds);
+  const unused = matching.filter((word) => !usedIds.has(word.id));
+  return pickFreshest(unused.length > 0 ? unused : matching, language, recentWordKeys);
 }

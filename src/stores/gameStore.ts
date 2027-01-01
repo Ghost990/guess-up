@@ -2,6 +2,7 @@ import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import { getCategoryForTurn, getTotalRounds, applyScore, GUESSER_POINTS, PRESENTER_POINTS } from "@/lib/game/rounds";
 import { fisherYatesShuffle } from "@/lib/game/randomization";
+import { rememberWord } from "@/lib/game/wordHistory";
 import { getDefaultPackId, getTaskPackManifest, pickWord } from "@/lib/game/wordPacks";
 import {
   RECAP_EVENT_SCHEMA_VERSION,
@@ -32,6 +33,8 @@ interface GameStore {
   language: Language;
   lastResult: RoundResult | null;
   roundHistory: RecapRoundEventV1[];
+  /** Words played on this device, oldest first. Survives new games so they start fresh. */
+  recentWordKeys: string[];
   setLanguage: (language: Language) => void;
   setupGame: (input: SetupGameInput) => void;
   startPlaying: () => void;
@@ -49,7 +52,7 @@ interface GameStore {
 
 type PersistedGameState = Pick<
   GameStore,
-  "game" | "language" | "lastResult" | "roundHistory"
+  "game" | "language" | "lastResult" | "roundHistory" | "recentWordKeys"
 >;
 
 function createId(prefix: string): string {
@@ -81,6 +84,7 @@ export const useGameStore = create<GameStore>()(
       language: "hu",
       lastResult: null,
       roundHistory: [],
+      recentWordKeys: [],
 
       setLanguage: (language) => {
         if (get().game) return;
@@ -112,6 +116,7 @@ export const useGameStore = create<GameStore>()(
           throw new Error(`Task pack "${resolvedPackId}" does not support every selected category.`);
         }
 
+        const { recentWordKeys } = get();
         const now = Date.now();
         const createdPlayers: Player[] = names.map((name) => ({
           id: createId("player"),
@@ -126,6 +131,7 @@ export const useGameStore = create<GameStore>()(
           difficulty,
           category: currentCategory,
           packId: resolvedPackId,
+          recentWordKeys,
         });
 
         const game: Game = {
@@ -152,7 +158,13 @@ export const useGameStore = create<GameStore>()(
           endedAt: null,
         };
 
-        set({ game, language, lastResult: null, roundHistory: [] });
+        set({
+          game,
+          language,
+          lastResult: null,
+          roundHistory: [],
+          recentWordKeys: rememberWord(recentWordKeys, language, currentWord.text),
+        });
       },
 
       startPlaying: () => {
@@ -251,7 +263,7 @@ export const useGameStore = create<GameStore>()(
       },
 
       startNextRound: () => {
-        const { game } = get();
+        const { game, recentWordKeys } = get();
         if (!game || game.phase !== "roundEnd") return;
 
         const nextRound = game.currentRound + 1;
@@ -269,6 +281,7 @@ export const useGameStore = create<GameStore>()(
           category: currentCategory,
           packId: game.settings.packId ?? getDefaultPackId(game.settings.language),
           excludeIds: game.usedWordIds,
+          recentWordKeys,
         });
 
         set({
@@ -284,6 +297,11 @@ export const useGameStore = create<GameStore>()(
             pausedRemainingMs: null,
           },
           lastResult: null,
+          recentWordKeys: rememberWord(
+            recentWordKeys,
+            game.settings.language,
+            currentWord.text,
+          ),
         });
       },
 
@@ -315,6 +333,7 @@ export const useGameStore = create<GameStore>()(
             language,
             lastResult: null,
             roundHistory: [],
+            recentWordKeys: [],
           };
         }
         if (version < 3) {
@@ -323,6 +342,7 @@ export const useGameStore = create<GameStore>()(
             language: state.language === "en" ? "en" : "hu",
             lastResult: state.lastResult ?? null,
             roundHistory: [],
+            recentWordKeys: [],
           };
         }
         return {
@@ -330,6 +350,7 @@ export const useGameStore = create<GameStore>()(
           language: state.language === "en" ? "en" : "hu",
           lastResult: state.lastResult ?? null,
           roundHistory: Array.isArray(state.roundHistory) ? state.roundHistory : [],
+          recentWordKeys: Array.isArray(state.recentWordKeys) ? state.recentWordKeys : [],
         } satisfies PersistedGameState;
       },
       partialize: (state) => ({
@@ -337,6 +358,7 @@ export const useGameStore = create<GameStore>()(
         language: state.language,
         lastResult: state.lastResult,
         roundHistory: state.roundHistory,
+        recentWordKeys: state.recentWordKeys,
       }),
     },
   ),

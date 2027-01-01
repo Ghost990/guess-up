@@ -4,8 +4,8 @@ The current game ships two large localized base libraries and six isolated theme
 
 Base libraries:
 
-- `src/data/words-hu.json` — Hungarian, version 2.0.0
-- `src/data/words-en.json` — English, version 2.3.0
+- `src/data/words-hu.json` — Hungarian, version 2.1.0
+- `src/data/words-en.json` — English, version 2.4.0
 
 Dedicated theme sources:
 
@@ -13,35 +13,35 @@ Dedicated theme sources:
 - `src/data/series-hu.json`, `src/data/series-en.json`
 - `src/data/gaming-hu.json`, `src/data/gaming-en.json`
 
-Each dedicated source is version 1.0.0 and contains 12 tasks: six `easy` and six `medium`.
+Each dedicated source is version 1.1.0 and contains 97–99 tasks, with at least 40 per difficulty and category.
 
 ## Verified counts
 
 ### Hungarian
 
-- Total: **540**
-- `easy`: 210
-- `medium`: 200
-- `hard`: 130
-- Unique IDs: 540
+- Total: **976**
+- `easy`: 341
+- `medium`: 347
+- `hard`: 288
+- Unique IDs: 976
 
 ### English
 
-- Total: **900**
-- `lowEnglish`: 180
-- `easy`: 180
-- `medium`: 180
-- `challenging`: 180
-- `hard`: 180
-- Unique IDs: 900
+- Total: **1,500**
+- `lowEnglish`: 300
+- `easy`: 300
+- `medium`: 300
+- `challenging`: 300
+- `hard`: 300
+- Unique IDs: 1,500
 
 ### Dedicated themes
 
-- Movies: 12 Hungarian + 12 English
-- Series: 12 Hungarian + 12 English
-- Gaming: 12 Hungarian + 12 English
-- Additional isolated tasks: **72**
-- Repository total: **1,512 records across eight JSON sources**
+- Movies: 98 Hungarian + 98 English
+- Series: 97 Hungarian + 97 English
+- Gaming: 99 Hungarian + 99 English
+- Additional isolated tasks: **588**
+- Repository total: **3,064 records across eight JSON sources**
 
 Supported category identifiers are `draw`, `explain`, and `signal`. A task can be compatible with one or more categories.
 
@@ -50,12 +50,12 @@ Supported category identifiers are `draw`, `explain`, and `signal`. A task can b
 ```json
 {
   "metadata": {
-    "version": "2.3.0",
+    "version": "2.4.0",
     "language": "en",
-    "totalWords": 900,
+    "totalWords": 1500,
     "categories": ["draw", "explain", "signal"],
     "difficulties": ["lowEnglish", "easy", "medium", "challenging", "hard"],
-    "lastUpdated": "2026-07-25"
+    "lastUpdated": "2027-01-01"
   },
   "words": [
     {
@@ -80,7 +80,8 @@ Supported category identifiers are `draw`, `explain`, and `signal`. A task can b
 - filters by exact difficulty;
 - filters by category compatibility;
 - excludes task IDs already used in the current game;
-- falls back to the full matching pool only when all matching IDs have been used;
+- skips words played in earlier games on the device, matched by visible text (`src/lib/game/wordHistory.ts`);
+- falls back to the least recently played quarter once every matching word has been played;
 - throws when no matching task exists.
 
 Selection uses the shared randomization helper rather than `Array.sort(() => Math.random() - 0.5)`.
@@ -90,6 +91,8 @@ Selection uses the shared randomization helper rather than `Array.sort(() => Mat
 A new task must:
 
 - have an ID unique within its JSON content source;
+- not repeat the visible text of another task of the same difficulty in that source;
+- come with a Hungarian gloss in `src/content/hints/lowEnglishHuGlosses.ts` if it is `lowEnglish`;
 - use a difficulty declared in that pack's metadata;
 - include at least one supported category;
 - have localized, family-appropriate text;

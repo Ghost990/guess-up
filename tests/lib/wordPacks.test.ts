@@ -4,12 +4,15 @@ import {
   getWordPackForContentSource,
   pickWord,
 } from "@/lib/game/wordPacks";
-import { taskPackRegistry } from "@/content/packs";
+import { taskContentSources, taskPackRegistry } from "@/content/packs";
+import { getWordKey } from "@/lib/game/wordHistory";
 import type { Category, Difficulty, Language } from "@/types";
 
 const languages: Language[] = ["hu", "en"];
 const standardDifficulties: Difficulty[] = ["easy", "medium", "hard"];
 const categories: Category[] = ["draw", "explain", "signal"];
+/** 8 players x 4 rounds, all in a single category. */
+const LONGEST_GAME_ROUNDS = 32;
 
 describe("localized word packs", () => {
   it.each(languages)("%s contains a healthy, valid task pool", (language) => {
@@ -26,7 +29,7 @@ describe("localized word packs", () => {
           (word) =>
             word.difficulty === difficulty && word.categories.includes(category),
         );
-        expect(matching.length).toBeGreaterThanOrEqual(10);
+        expect(matching.length).toBeGreaterThanOrEqual(100);
       }
     }
   });
@@ -51,7 +54,7 @@ describe("localized word packs", () => {
         const matching = pack.words.filter(
           (word) => word.difficulty === difficulty && word.categories.includes(category),
         );
-        expect(matching).toHaveLength(60);
+        expect(matching).toHaveLength(100);
       }
     }
   });
@@ -130,6 +133,51 @@ describe("localized word packs", () => {
     expect(matchingIds).toContain(word.id);
   });
 
+  it("never repeats a visible word within one difficulty of a content source", () => {
+    for (const source of taskContentSources) {
+      for (const difficulty of source.difficulties) {
+        const keys = getWordPackForContentSource(source.id).words
+          .filter((word) => word.difficulty === difficulty)
+          .map((word) => getWordKey(source.locale, word.text));
+        expect(new Set(keys).size, `${source.id} ${difficulty}`).toBe(keys.length);
+      }
+    }
+  });
+
+  it("skips words played earlier, even when they come from another difficulty", () => {
+    const easyDraw = getWordPack("en").words.filter(
+      (word) => word.difficulty === "easy" && word.categories.includes("draw"),
+    );
+    const [fresh, ...played] = easyDraw;
+
+    for (let attempt = 0; attempt < 20; attempt += 1) {
+      const word = pickWord({
+        language: "en",
+        difficulty: "easy",
+        category: "draw",
+        recentWordKeys: played.map((entry) => getWordKey("en", entry.text.toUpperCase())),
+      });
+      expect(word.id).toBe(fresh.id);
+    }
+  });
+
+  it("recycles the least recently played words once everything was played", () => {
+    const easyDraw = getWordPack("en").words.filter(
+      (word) => word.difficulty === "easy" && word.categories.includes("draw"),
+    );
+    const oldest = new Set(easyDraw.slice(0, easyDraw.length / 4).map((word) => word.id));
+
+    for (let attempt = 0; attempt < 50; attempt += 1) {
+      const word = pickWord({
+        language: "en",
+        difficulty: "easy",
+        category: "draw",
+        recentWordKeys: easyDraw.map((entry) => getWordKey("en", entry.text)),
+      });
+      expect(oldest.has(word.id)).toBe(true);
+    }
+  });
+
   it.each([
     { packId: "movies-hungarian", language: "hu", idPrefix: "movies-hu-" },
     { packId: "movies-english", language: "en", idPrefix: "movies-en-" },
@@ -142,7 +190,7 @@ describe("localized word packs", () => {
     expect(manifest).toBeDefined();
 
     const sourcePack = getWordPackForContentSource(manifest!.contentSource.id);
-    expect(sourcePack.words).toHaveLength(12);
+    expect(sourcePack.words).toHaveLength(sourcePack.metadata.totalWords);
     expect(getWordPack(language).words.some((word) => word.id.startsWith(idPrefix))).toBe(false);
 
     for (const difficulty of manifest!.compatibility.difficulties) {
@@ -150,7 +198,7 @@ describe("localized word packs", () => {
         const candidates = sourcePack.words.filter(
           (word) => word.difficulty === difficulty && word.categories.includes(category),
         );
-        expect(candidates).toHaveLength(2);
+        expect(candidates.length).toBeGreaterThanOrEqual(LONGEST_GAME_ROUNDS);
 
         const word = pickWord({ language, difficulty, category, packId });
         expect(word.id.startsWith(idPrefix)).toBe(true);

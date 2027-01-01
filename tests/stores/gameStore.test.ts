@@ -21,6 +21,7 @@ describe("game store", () => {
       language: "hu",
       lastResult: null,
       roundHistory: [],
+      recentWordKeys: [],
     });
     vi.useRealTimers();
   });
@@ -180,6 +181,53 @@ describe("game store", () => {
     ]);
     expect(useGameStore.getState().roundHistory.every((event) => event.schemaVersion === 1))
       .toBe(true);
+  });
+
+  it.each([
+    { packId: "classic-hungarian", language: "hu", difficulty: "hard", categories: ["draw"], games: 3 },
+    { packId: "movies-hungarian", language: "hu", difficulty: "easy", categories: ["draw"], games: 1 },
+    { packId: "series-hungarian", language: "hu", difficulty: "medium", categories: ["draw"], games: 1 },
+    { packId: "gaming-english", language: "en", difficulty: "medium", categories: ["signal"], games: 1 },
+    { packId: "classic-english", language: "en", difficulty: "lowEnglish", categories: ["draw"], games: 3 },
+  ] as const)(
+    "never repeats a word across $games full-length $packId $difficulty game(s)",
+    ({ packId, language, difficulty, categories, games }) => {
+      const played: string[] = [];
+      for (let index = 0; index < games; index += 1) {
+        useGameStore.getState().setupGame({
+          playerNames: Array.from({ length: 8 }, (_, player) => `Player ${player}`),
+          difficulty,
+          roundsPerPlayer: 4,
+          roundDuration: 60000,
+          language,
+          packId,
+          categories: [...categories],
+        });
+        while (useGameStore.getState().game?.phase !== "gameOver") {
+          played.push(useGameStore.getState().game!.currentWord.text.toLowerCase());
+          useGameStore.getState().startPlaying();
+          useGameStore.getState().endRound(false);
+          useGameStore.getState().startNextRound();
+        }
+        useGameStore.getState().resetGame();
+      }
+
+      expect(played).toHaveLength(32 * games);
+      expect(new Set(played).size).toBe(played.length);
+    },
+  );
+
+  it("loads saves without a word history and keeps persisting new words", async () => {
+    localStorage.setItem("guessup-game-state", JSON.stringify({
+      state: { game: null, language: "hu", lastResult: null, roundHistory: [] },
+      version: 3,
+    }));
+    await useGameStore.persist.rehydrate();
+    expect(useGameStore.getState().recentWordKeys).toEqual([]);
+
+    setup(["Anna", "Béla"], 1);
+    const saved = JSON.parse(localStorage.getItem("guessup-game-state")!);
+    expect(saved.state.recentWordKeys).toHaveLength(1);
   });
 
   it("resets the game while keeping the selected language", () => {

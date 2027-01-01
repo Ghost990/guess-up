@@ -11,7 +11,7 @@ export const gamingHungarianPackManifest = {
   },
   audience: "family",
   availability: "free",
-  version: "1.0.0",
+  version: "1.1.0",
   contentSource: {
     id: "gaming-pack-hu",
     kind: "pack-data",

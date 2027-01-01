@@ -25,10 +25,11 @@ Egytelefonos, pass-and-play activity party game. A lokalizált Hoppra kezdőolda
 
 ## Task packok
 
-- Magyar alapkönyvtár: 540 (`easy`, `medium`, `hard`)
-- Angol alapkönyvtár: 900 (`lowEnglish`, `easy`, `medium`, `challenging`, `hard`)
-- Külön filmes, sorozatos és gaming források: témánként és nyelvenként 12, összesen 72 további feladat
+- Magyar alapkönyvtár: 976 (`easy`, `medium`, `hard`)
+- Angol alapkönyvtár: 1500 (`lowEnglish`, `easy`, `medium`, `challenging`, `hard`)
+- Külön filmes, sorozatos és gaming források: témánként és nyelvenként 97–99, összesen 588 további feladat
 - 10 verziózott experience manifest: nyelvenként 5
+- Szóismétlés ellen: `recentWordKeys` (perzisztált, játékokon átívelő, szöveg alapú előzmény)
 - Kategóriák: `draw`, `explain`, `signal`
 
 ## Aktuális termékfelületek

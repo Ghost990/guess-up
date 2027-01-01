@@ -116,28 +116,28 @@ Current experience manifests:
 
 ## Task sources
 
-- Hungarian base library: **540 tasks**
-  - easy: 210
-  - medium: 200
-  - hard: 130
-- English base library: **900 tasks**
-  - lowEnglish: 180
-  - easy: 180
-  - medium: 180
-  - challenging: 180
-  - hard: 180
-- Dedicated movie, series, and gaming sources: **12 tasks per theme and language**
-  - Hungarian isolated theme tasks: 36
-  - English isolated theme tasks: 36
+- Hungarian base library: **976 tasks**
+  - easy: 341
+  - medium: 347
+  - hard: 288
+- English base library: **1,500 tasks**
+  - lowEnglish: 300
+  - easy: 300
+  - medium: 300
+  - challenging: 300
+  - hard: 300
+- Dedicated movie, series, and gaming sources: **97–99 tasks per theme and language**
+  - Hungarian isolated theme tasks: 294
+  - English isolated theme tasks: 294
 
-The repository contains **1,512 task records across eight JSON content sources**. IDs are unique within each source. Runtime selection resolves the selected manifest's content source, then filters by language, difficulty, category compatibility, and previously used IDs.
+The repository contains **3,064 task records across eight JSON content sources**. IDs are unique within each source. Runtime selection resolves the selected manifest's content source, then filters by language, difficulty, category compatibility, previously used IDs, and the persisted device-wide word history.
 
 ## Verified quality gates
 
 ```text
 pnpm lint       passed
 pnpm typecheck  passed
-pnpm test       102/102 passed across 22 files
+pnpm test       111/111 passed across 22 files
 pnpm build      passed; static / and /new-game routes generated
 pnpm test:e2e   2/2 passed (Desktop Chrome + Pixel 5)
 pnpm test:pwa   1/1 passed (production Pixel 5, controlled offline reload)
@@ -166,7 +166,7 @@ Bounded production visual QA:
 - `Hoppra!` is a working recommendation, not completed trademark clearance.
 - RDAP “not found” signals for candidate domains are not registrar availability guarantees.
 - Offline support depends on one successful production load; the build-level Pixel 5 test covers install, control, namespaced caches, and offline `/new-game` reload.
-- Classic/challenge/easy experiences reuse filtered base libraries; movie, series, and gaming packs have isolated but intentionally small 12-task-per-locale starter sources that need editorial expansion.
+- Classic/challenge/easy experiences reuse filtered base libraries; movie, series, and gaming packs have isolated sources with at least 40 tasks per difficulty and category, which covers the longest 32-round game.
 - Entitlement boundaries exist, but no production StoreKit, Google Play, Stripe, or account backend is connected.
 - The approved Supabase/Stripe data and entitlement design is documented, while all packs remain intentionally open.
 - Recap sharing is local browser functionality; there are no hosted recap URLs or server analytics yet.

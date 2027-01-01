@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { type CSSProperties, useEffect, useRef, useState } from "react";
 import { CheckGlyph, HideGlyph, RevealGlyph, SkipGlyph } from "@/components/icons";
 import { EffectsSettings } from "@/components/effects/EffectsSettings";
 import { useEffects } from "@/components/effects/EffectsProvider";
@@ -97,6 +97,9 @@ export function GamePlay() {
   const roundNumber = game.currentRound + 1;
   const progressLabel = `${copy.common.round} ${roundNumber} / ${game.settings.totalRounds}`;
   const promptLength = game.currentWord.text.trim().length;
+  const longestWord = Math.max(
+    ...game.currentWord.text.trim().split(/[\s-]+/).map((part) => part.length),
+  );
   const promptTextSize = promptLength > 26 ? "long" : promptLength > 15 ? "medium" : "short";
 
   if (game.phase === "wordReveal" && !wordRevealed) {
@@ -153,7 +156,9 @@ export function GamePlay() {
           ) : null}
           <CategoryBadge category={game.currentCategory} language={language} />
           <p>{copy.reveal.label}</p>
-          <h1>{game.currentWord.text}</h1>
+          <h1 style={{ "--longest-word": longestWord } as CSSProperties}>
+            {game.currentWord.text}
+          </h1>
           <p className="category-instruction">
             {copy.categories[game.currentCategory].instruction}
           </p>

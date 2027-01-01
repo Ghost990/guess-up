@@ -32,15 +32,15 @@ Mobile-first, single-device party game for 2–8 players. Pass one phone around,
 - Pass or no correct guesser: no points
 - The presenter cannot score as the guesser
 - The selected task language is frozen when the game starts
-- Used task IDs are avoided until the matching pool is exhausted
+- Words do not repeat within a game, and words from earlier games on the same device are avoided until the matching pool is exhausted
 
 See [GAME_RULES.md](GAME_RULES.md) for the canonical behavior.
 
 ## Task packs and content sources
 
-- Hungarian base library: **540** tasks across `easy`, `medium`, and `hard`
-- English base library: **900** tasks across `lowEnglish`, `easy`, `medium`, `challenging`, and `hard`
-- Dedicated movie, series, and gaming sources: **12 tasks per theme and language**, 72 additional tasks total
+- Hungarian base library: **976** tasks across `easy`, `medium`, and `hard`
+- English base library: **1,500** tasks across `lowEnglish`, `easy`, `medium`, `challenging`, and `hard`
+- Dedicated movie, series, and gaming sources: **97–99 tasks per theme and language**, 588 additional tasks total
 - Experience manifests: **10** total — five Hungarian and five English
 - Categories: `draw`, `explain`, `signal`
 

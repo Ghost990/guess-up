@@ -806,7 +806,7 @@ h3,
   border-radius: 0;
   box-shadow: inset 0 -5px 0 color-mix(in srgb, var(--pack-accent) 42%, transparent);
   font-family: var(--font-display), var(--font-display-fallback);
-  font-size: clamp(3rem, 12vw, 6rem);
+  font-size: min(clamp(3rem, 12vw, 6rem), calc(160vw / var(--longest-word, 1)));
   font-weight: 900;
   letter-spacing: -0.025em;
   line-height: 0.9;
@@ -1701,7 +1701,7 @@ h3,
   .reveal-screen[data-pack-surface="cinema"] .reveal-content h1,
   .reveal-screen[data-pack-surface="broadcast"] .reveal-content h1,
   .reveal-screen[data-pack-surface="arcade"] .reveal-content h1 {
-    font-size: clamp(2.8rem, 14vw, 4.8rem);
+    font-size: min(clamp(2.8rem, 14vw, 4.8rem), calc(160vw / var(--longest-word, 1)));
   }
 
   .game-topbar {

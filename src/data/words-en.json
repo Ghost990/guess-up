@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "version": "2.3.0",
+    "version": "2.4.0",
     "language": "en",
-    "totalWords": 900,
+    "totalWords": 1500,
     "categories": [
       "draw",
       "explain",
@@ -15,7 +15,7 @@
       "challenging",
       "hard"
     ],
-    "lastUpdated": "2026-07-25"
+    "lastUpdated": "2027-01-01"
   },
   "words": [
     {
@@ -11892,6 +11892,8406 @@
       ],
       "difficulty": "hard",
       "length": 31,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x001",
+      "text": "pen",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x002",
+      "text": "pencil",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x003",
+      "text": "bag",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x004",
+      "text": "watch",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x005",
+      "text": "glasses",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 7,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x006",
+      "text": "knife",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x007",
+      "text": "plate",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x008",
+      "text": "orange",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x009",
+      "text": "grapes",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x010",
+      "text": "carrot",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x011",
+      "text": "potato",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x012",
+      "text": "tomato",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x013",
+      "text": "sheep",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x014",
+      "text": "chicken",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 7,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x015",
+      "text": "bear",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x016",
+      "text": "monkey",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x017",
+      "text": "ear",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x018",
+      "text": "mouth",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x019",
+      "text": "leg",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x020",
+      "text": "hair",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x021",
+      "text": "tooth",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x022",
+      "text": "dress",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x023",
+      "text": "trousers",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 8,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x024",
+      "text": "coat",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x025",
+      "text": "gloves",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x026",
+      "text": "computer",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 8,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x027",
+      "text": "television",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 10,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x028",
+      "text": "truck",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x029",
+      "text": "rocket",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x030",
+      "text": "flag",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x031",
+      "text": "ladder",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x032",
+      "text": "island",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x033",
+      "text": "sofa",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x034",
+      "text": "scissors",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 8,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x035",
+      "text": "strawberry",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 10,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x036",
+      "text": "lemon",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x037",
+      "text": "mushroom",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 8,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x038",
+      "text": "spider",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x039",
+      "text": "turtle",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-draw-x040",
+      "text": "owl",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x001",
+      "text": "brother",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 7,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x002",
+      "text": "sister",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x003",
+      "text": "grandmother",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 11,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x004",
+      "text": "grandfather",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 11,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x005",
+      "text": "boy",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x006",
+      "text": "girl",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x007",
+      "text": "name",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x008",
+      "text": "week",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x009",
+      "text": "year",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x010",
+      "text": "today",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x011",
+      "text": "tomorrow",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 8,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x012",
+      "text": "yesterday",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 9,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x013",
+      "text": "spring",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x014",
+      "text": "autumn",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x015",
+      "text": "snow",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x016",
+      "text": "wind",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x017",
+      "text": "sugar",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x018",
+      "text": "salt",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x019",
+      "text": "lunch",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x020",
+      "text": "dinner",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x021",
+      "text": "shop",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x022",
+      "text": "street",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x023",
+      "text": "park",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x024",
+      "text": "hotel",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x025",
+      "text": "zoo",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x026",
+      "text": "nurse",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x027",
+      "text": "long",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x028",
+      "text": "short",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x029",
+      "text": "new",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x030",
+      "text": "heavy",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x031",
+      "text": "easy",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x032",
+      "text": "rich",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x033",
+      "text": "sick",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x034",
+      "text": "strong",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x035",
+      "text": "yellow",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x036",
+      "text": "brown",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x037",
+      "text": "ticket",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x038",
+      "text": "letter",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x039",
+      "text": "present",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 7,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-explain-x040",
+      "text": "wedding",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 7,
+      "tags": [
+        "low-english",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x001",
+      "text": "crawl",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x002",
+      "text": "jog",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x003",
+      "text": "kneel",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x004",
+      "text": "bow",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x005",
+      "text": "yawn",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x006",
+      "text": "stretch",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 7,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x007",
+      "text": "scratch",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 7,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x008",
+      "text": "shiver",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x009",
+      "text": "blow",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x010",
+      "text": "bite",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x011",
+      "text": "chew",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x012",
+      "text": "lick",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x013",
+      "text": "smell",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x014",
+      "text": "taste",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x015",
+      "text": "touch",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x016",
+      "text": "cut",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x017",
+      "text": "paint",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x018",
+      "text": "draw",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x019",
+      "text": "type",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x020",
+      "text": "iron",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x021",
+      "text": "sweep",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x022",
+      "text": "sew",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x023",
+      "text": "hammer",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x024",
+      "text": "pour",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x025",
+      "text": "stir",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x026",
+      "text": "shake",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x027",
+      "text": "turn",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x028",
+      "text": "spin",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x029",
+      "text": "slip",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x030",
+      "text": "fight",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x031",
+      "text": "drop",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x032",
+      "text": "shave",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x033",
+      "text": "shower",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x034",
+      "text": "snore",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x035",
+      "text": "whistle",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 7,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x036",
+      "text": "nod",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x037",
+      "text": "salute",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 6,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x038",
+      "text": "give",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 4,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x039",
+      "text": "march",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 5,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "low-signal-x040",
+      "text": "hop",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "lowEnglish",
+      "length": 3,
+      "tags": [
+        "low-english",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x001",
+      "text": "watermelon",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 10,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x002",
+      "text": "lollipop",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 8,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x003",
+      "text": "cupcake",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x004",
+      "text": "pancake",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x005",
+      "text": "cookie",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 6,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x006",
+      "text": "milkshake",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 9,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x007",
+      "text": "kite",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 4,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x008",
+      "text": "drum",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 4,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x009",
+      "text": "trumpet",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x010",
+      "text": "violin",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 6,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x011",
+      "text": "tiger",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 5,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x012",
+      "text": "zebra",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 5,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x013",
+      "text": "giraffe",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x014",
+      "text": "dolphin",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x015",
+      "text": "whale",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 5,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x016",
+      "text": "shark",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 5,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x017",
+      "text": "parrot",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 6,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x018",
+      "text": "squirrel",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 8,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x019",
+      "text": "ladybug",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x020",
+      "text": "scarecrow",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 9,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x021",
+      "text": "igloo",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 5,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x022",
+      "text": "anchor",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 6,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x023",
+      "text": "swing",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 5,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x024",
+      "text": "slide",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 5,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x025",
+      "text": "roller skates",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 13,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x026",
+      "text": "teddy bear",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 10,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x027",
+      "text": "crayon",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 6,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x028",
+      "text": "paintbrush",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 10,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x029",
+      "text": "toaster",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x030",
+      "text": "bathtub",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x031",
+      "text": "fence",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 5,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x032",
+      "text": "barn",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 4,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x033",
+      "text": "flashlight",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 10,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x034",
+      "text": "necklace",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 8,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x035",
+      "text": "sunglasses",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 10,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x036",
+      "text": "wizard hat",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 10,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x037",
+      "text": "spaceship",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 9,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x038",
+      "text": "lightning",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 9,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x039",
+      "text": "crab",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 4,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-draw-x040",
+      "text": "pumpkin",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x001",
+      "text": "cousin",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 6,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x002",
+      "text": "best friend",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 11,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x003",
+      "text": "birthday party",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 14,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x004",
+      "text": "pocket money",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 12,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x005",
+      "text": "bedtime",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x006",
+      "text": "lunch box",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 9,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x007",
+      "text": "school bus",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 10,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x008",
+      "text": "summer camp",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 11,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x009",
+      "text": "swimming pool",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 13,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x010",
+      "text": "bakery",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 6,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x011",
+      "text": "farm",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 4,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x012",
+      "text": "circus",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 6,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x013",
+      "text": "magic",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 5,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x014",
+      "text": "pet",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 3,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x015",
+      "text": "toy",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 3,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x016",
+      "text": "nickname",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 8,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x017",
+      "text": "favorite food",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 13,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x018",
+      "text": "rainy day",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 9,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x019",
+      "text": "snow day",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 8,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x020",
+      "text": "road trip",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 9,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x021",
+      "text": "picnic",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 6,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x022",
+      "text": "sleepover",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 9,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x023",
+      "text": "costume",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x024",
+      "text": "cartoon",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x025",
+      "text": "comic book",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 10,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x026",
+      "text": "fairy tale",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 10,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x027",
+      "text": "hero",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 4,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x028",
+      "text": "monster",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x029",
+      "text": "market",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 6,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x030",
+      "text": "bank",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 4,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x031",
+      "text": "post office",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 11,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x032",
+      "text": "dentist",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x033",
+      "text": "pilot",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 5,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x034",
+      "text": "haircut",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x035",
+      "text": "noise",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 5,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x036",
+      "text": "team captain",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 12,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x037",
+      "text": "lullaby",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x038",
+      "text": "allowance",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 9,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x039",
+      "text": "sunburn",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 7,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-explain-x040",
+      "text": "leftovers",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "easy",
+      "length": 9,
+      "tags": [
+        "easy",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x001",
+      "text": "playing hide-and-seek",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 21,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x002",
+      "text": "jumping rope",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 12,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x003",
+      "text": "hula hooping",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 12,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x004",
+      "text": "flying a kite",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 13,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x005",
+      "text": "blowing bubbles",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 15,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x006",
+      "text": "building a sandcastle",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 21,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x007",
+      "text": "licking an ice cream",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 20,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x008",
+      "text": "eating spaghetti",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 16,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x009",
+      "text": "drinking through a straw",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 24,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x010",
+      "text": "pouring a cup of tea",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 20,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x011",
+      "text": "cracking an egg",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 15,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x012",
+      "text": "flipping a pancake",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 18,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x013",
+      "text": "rocking a baby",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 14,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x014",
+      "text": "petting a cat",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 13,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x015",
+      "text": "milking a cow",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 13,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x016",
+      "text": "riding a horse",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 14,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x017",
+      "text": "rowing a boat",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 13,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x018",
+      "text": "throwing a snowball",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 19,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x019",
+      "text": "shoveling snow",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 14,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x020",
+      "text": "putting on socks",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 16,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x021",
+      "text": "zipping up a jacket",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 19,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x022",
+      "text": "making the bed",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 14,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x023",
+      "text": "vacuuming the floor",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 19,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x024",
+      "text": "ironing a shirt",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 15,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x025",
+      "text": "washing the dishes",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 18,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x026",
+      "text": "hanging up laundry",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 18,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x027",
+      "text": "taking a shower",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 15,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x028",
+      "text": "drying your hair",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 16,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x029",
+      "text": "looking in the mirror",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 21,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x030",
+      "text": "knocking on a door",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 18,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x031",
+      "text": "ringing a doorbell",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 18,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x032",
+      "text": "stepping in gum",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 15,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x033",
+      "text": "slipping on a banana peel",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 25,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x034",
+      "text": "playing the trumpet",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 19,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x035",
+      "text": "playing the violin",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 18,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x036",
+      "text": "arm wrestling",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 13,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x037",
+      "text": "marching like a soldier",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 23,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x038",
+      "text": "walking like a penguin",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 22,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x039",
+      "text": "tickling someone",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 16,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "easy-signal-x040",
+      "text": "stretching in the morning",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "easy",
+      "length": 25,
+      "tags": [
+        "easy",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x001",
+      "text": "carousel",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 8,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x002",
+      "text": "drawbridge",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 10,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x003",
+      "text": "lawnmower",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x004",
+      "text": "wheelbarrow",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 11,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x005",
+      "text": "watering can",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 12,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x006",
+      "text": "toolbox",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x007",
+      "text": "fire extinguisher",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 17,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x008",
+      "text": "hammock",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x009",
+      "text": "rocking chair",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 13,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x010",
+      "text": "chandelier",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 10,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x011",
+      "text": "grandfather clock",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 17,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x012",
+      "text": "typewriter",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 10,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x013",
+      "text": "record player",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 13,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x014",
+      "text": "jukebox",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x015",
+      "text": "vending machine",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 15,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x016",
+      "text": "shopping cart",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 13,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x017",
+      "text": "escalator",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x018",
+      "text": "parking meter",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 13,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x019",
+      "text": "gas station",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 11,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x020",
+      "text": "cable car",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x021",
+      "text": "bulldozer",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x022",
+      "text": "excavator",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x023",
+      "text": "canoe",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 5,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x024",
+      "text": "surfboard",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x025",
+      "text": "snow globe",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 10,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x026",
+      "text": "gingerbread house",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 17,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x027",
+      "text": "birdhouse",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x028",
+      "text": "scuba diver",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 11,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x029",
+      "text": "ballerina",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x030",
+      "text": "cowboy",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 6,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x031",
+      "text": "ninja",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 5,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x032",
+      "text": "mummy",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 5,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x033",
+      "text": "werewolf",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 8,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x034",
+      "text": "unicorn",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x035",
+      "text": "seahorse",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 8,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x036",
+      "text": "lobster",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x037",
+      "text": "chameleon",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x038",
+      "text": "sloth",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 5,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x039",
+      "text": "pretzel",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-draw-x040",
+      "text": "sushi",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "medium",
+      "length": 5,
+      "tags": [
+        "medium",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x001",
+      "text": "sunrise",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x002",
+      "text": "midnight",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 8,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x003",
+      "text": "rush hour",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x004",
+      "text": "traffic jam",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 11,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x005",
+      "text": "deadline",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 8,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x006",
+      "text": "salary",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 6,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x007",
+      "text": "interview",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x008",
+      "text": "vacation",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 8,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x009",
+      "text": "passport",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 8,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x010",
+      "text": "customs",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x011",
+      "text": "jet lag",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x012",
+      "text": "insurance",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x013",
+      "text": "discount",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 8,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x014",
+      "text": "receipt",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x015",
+      "text": "budget",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 6,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x016",
+      "text": "babysitter",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 10,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x017",
+      "text": "roommate",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 8,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x018",
+      "text": "wedding anniversary",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 19,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x019",
+      "text": "graduation",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 10,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x020",
+      "text": "retirement",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 10,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x021",
+      "text": "volunteer",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x022",
+      "text": "charity",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x023",
+      "text": "election",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 8,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x024",
+      "text": "newspaper",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x025",
+      "text": "podcast",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x026",
+      "text": "rumor",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 5,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x027",
+      "text": "compliment",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 10,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x028",
+      "text": "advice",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 6,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x029",
+      "text": "apology",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x030",
+      "text": "argument",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 8,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x031",
+      "text": "revenge",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x032",
+      "text": "boredom",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x033",
+      "text": "confidence",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 10,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x034",
+      "text": "fear of heights",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 15,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x035",
+      "text": "first aid",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 9,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x036",
+      "text": "bargain",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 7,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x037",
+      "text": "spare time",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 10,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x038",
+      "text": "weather forecast",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 16,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x039",
+      "text": "detour",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 6,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-explain-x040",
+      "text": "housewarming party",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "medium",
+      "length": 18,
+      "tags": [
+        "medium",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x001",
+      "text": "hailing a taxi",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 14,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x002",
+      "text": "hitchhiking",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 11,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x003",
+      "text": "assembling a puzzle",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 19,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x004",
+      "text": "parallel parking",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 16,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x005",
+      "text": "changing a tire",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 15,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x006",
+      "text": "filling up the gas tank",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 23,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x007",
+      "text": "walking through airport security",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 32,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x008",
+      "text": "swatting a fly",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 14,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x009",
+      "text": "shuffling cards",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 15,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x010",
+      "text": "rolling dice",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 12,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x011",
+      "text": "throwing darts",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 14,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x012",
+      "text": "playing table tennis",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 20,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x013",
+      "text": "playing golf",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 12,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x014",
+      "text": "scoring a goal",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 14,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x015",
+      "text": "surfing a wave",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 14,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x016",
+      "text": "climbing a ladder",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 17,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x017",
+      "text": "painting a fence",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 16,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x018",
+      "text": "hammering a nail",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 16,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x019",
+      "text": "sawing wood",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 11,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x020",
+      "text": "hanging a picture",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 17,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x021",
+      "text": "mowing the lawn",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 15,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x022",
+      "text": "raking leaves",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 13,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x023",
+      "text": "carving a pumpkin",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 17,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x024",
+      "text": "decorating a Christmas tree",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 27,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x025",
+      "text": "hunting for Easter eggs",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 23,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x026",
+      "text": "singing karaoke",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 15,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x027",
+      "text": "dancing the tango",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 17,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x028",
+      "text": "getting a haircut",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 17,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x029",
+      "text": "visiting the dentist",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 20,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x030",
+      "text": "putting in contact lenses",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 25,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x031",
+      "text": "burning the toast",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 17,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x032",
+      "text": "spilling a drink",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 16,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x033",
+      "text": "chopping vegetables",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 19,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x034",
+      "text": "kneading dough",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 14,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x035",
+      "text": "eating with chopsticks",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 22,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x036",
+      "text": "toasting at a wedding",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 21,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x037",
+      "text": "catching a bouquet",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 18,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x038",
+      "text": "walking into a glass door",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 25,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x039",
+      "text": "being chased by a bee",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 21,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "medium-signal-x040",
+      "text": "waiting for a slow download",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "medium",
+      "length": 27,
+      "tags": [
+        "medium",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x001",
+      "text": "haunted mansion",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 15,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x002",
+      "text": "lunar landing",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 13,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x003",
+      "text": "sunken treasure",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 15,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x004",
+      "text": "Viking longship",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 15,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x005",
+      "text": "Roman aqueduct",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 14,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x006",
+      "text": "Egyptian tomb",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 13,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x007",
+      "text": "Japanese garden",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 15,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x008",
+      "text": "jousting tournament",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 19,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x009",
+      "text": "chariot race",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 12,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x010",
+      "text": "stained-glass window",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 20,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x011",
+      "text": "spiral staircase",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 16,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x012",
+      "text": "revolving door",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 14,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x013",
+      "text": "hedge maze",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 10,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x014",
+      "text": "drive-in theater",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 16,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x015",
+      "text": "mosaic floor",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 12,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x016",
+      "text": "oil painting",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 12,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x017",
+      "text": "ice sculpture",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 13,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x018",
+      "text": "desert caravan",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 14,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x019",
+      "text": "tidal pool",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 10,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x020",
+      "text": "sinkhole",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 8,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x021",
+      "text": "landslide",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 9,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x022",
+      "text": "avalanche",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 9,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x023",
+      "text": "eye of a hurricane",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 18,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x024",
+      "text": "geyser eruption",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 15,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x025",
+      "text": "polar expedition",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 16,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x026",
+      "text": "dog sledding",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 12,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x027",
+      "text": "sailing regatta",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 15,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x028",
+      "text": "Formula One pit stop",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 20,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x029",
+      "text": "relay race",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 10,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x030",
+      "text": "synchronized swimming",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 21,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x031",
+      "text": "pole vault",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 10,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x032",
+      "text": "flea market",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 11,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x033",
+      "text": "antique shop",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 12,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x034",
+      "text": "vineyard harvest",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 16,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x035",
+      "text": "oil rig",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 7,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x036",
+      "text": "cargo ship",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 10,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x037",
+      "text": "canal lock",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 10,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x038",
+      "text": "wax museum",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 10,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x039",
+      "text": "open-air concert",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 16,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-draw-x040",
+      "text": "crop circle",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "challenging",
+      "length": 11,
+      "tags": [
+        "challenging",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x001",
+      "text": "ambiguity",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 9,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x002",
+      "text": "hypocrisy",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 9,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x003",
+      "text": "integrity",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 9,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x004",
+      "text": "intuition",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 9,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x005",
+      "text": "solidarity",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 10,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x006",
+      "text": "tolerance",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 9,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x007",
+      "text": "charisma",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 8,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x008",
+      "text": "arrogance",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 9,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x009",
+      "text": "humility",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 8,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x010",
+      "text": "stubbornness",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 12,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x011",
+      "text": "homecoming",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 10,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x012",
+      "text": "perfectionism",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 13,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x013",
+      "text": "minimalism",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 10,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x014",
+      "text": "bureaucracy",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 11,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x015",
+      "text": "etiquette",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 9,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x016",
+      "text": "hospitality",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 11,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x017",
+      "text": "craftsmanship",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 13,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x018",
+      "text": "silver lining",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 13,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x019",
+      "text": "blessing in disguise",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 20,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x020",
+      "text": "wild goose chase",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 16,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x021",
+      "text": "elephant in the room",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 20,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x022",
+      "text": "last straw",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 10,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x023",
+      "text": "rule of thumb",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 13,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x024",
+      "text": "wake-up call",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 12,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x025",
+      "text": "win-win situation",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 17,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x026",
+      "text": "worst-case scenario",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 19,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x027",
+      "text": "hindsight",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 9,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x028",
+      "text": "benefit of the doubt",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 20,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x029",
+      "text": "fear of missing out",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 19,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x030",
+      "text": "small talk",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 10,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x031",
+      "text": "word of mouth",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 13,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x032",
+      "text": "brainstorming",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 13,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x033",
+      "text": "role model",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 10,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x034",
+      "text": "black sheep",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 11,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x035",
+      "text": "rite of passage",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 15,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x036",
+      "text": "poetic justice",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 14,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x037",
+      "text": "sibling rivalry",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 15,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x038",
+      "text": "unwritten rule",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 14,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x039",
+      "text": "vicious circle",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 14,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-explain-x040",
+      "text": "trial and error",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "challenging",
+      "length": 15,
+      "tags": [
+        "challenging",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x001",
+      "text": "haggling at a market",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 20,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x002",
+      "text": "bluffing in poker",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 17,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x003",
+      "text": "gossiping about a neighbor",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 26,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x004",
+      "text": "biting your tongue",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 18,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x005",
+      "text": "holding a grudge",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 16,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x006",
+      "text": "swallowing your pride",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 21,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x007",
+      "text": "walking on eggshells",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 20,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x008",
+      "text": "turning a blind eye",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 19,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x009",
+      "text": "giving the cold shoulder",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 24,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x010",
+      "text": "spilling the beans",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 18,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x011",
+      "text": "burning the midnight oil",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 24,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x012",
+      "text": "pulling someone's leg",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 21,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x013",
+      "text": "keeping your fingers crossed",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 28,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x014",
+      "text": "getting cold feet",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 17,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x015",
+      "text": "rolling your eyes",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 17,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x016",
+      "text": "losing your voice",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 17,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x017",
+      "text": "forgetting your lines on stage",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 30,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x018",
+      "text": "dropping your phone in water",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 28,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x019",
+      "text": "waking up from a nightmare",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 26,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x020",
+      "text": "walking into a surprise party",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 29,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x021",
+      "text": "getting lost in a supermarket",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 29,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x022",
+      "text": "trying to stay awake in a lecture",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 33,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x023",
+      "text": "stepping on a toy brick",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 23,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x024",
+      "text": "wrestling with a garden hose",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 28,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x025",
+      "text": "carrying too many groceries",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 27,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x026",
+      "text": "chasing a runaway shopping cart",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 31,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x027",
+      "text": "scraping ice off a windshield",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 29,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x028",
+      "text": "catching the last train",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 23,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x029",
+      "text": "fighting off mosquitoes",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 23,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x030",
+      "text": "walking a very strong dog",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 25,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x031",
+      "text": "bathing an unwilling cat",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 24,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x032",
+      "text": "feeding a picky toddler",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 23,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x033",
+      "text": "opening a bag of chips quietly",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 30,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x034",
+      "text": "pretending to be asleep",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 23,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x035",
+      "text": "reading tiny print without glasses",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 34,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x036",
+      "text": "getting a song stuck in your head",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 33,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x037",
+      "text": "waving at the wrong person",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 26,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x038",
+      "text": "tasting food that is too spicy",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 30,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x039",
+      "text": "rehearsing an apology",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 21,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "challenging-signal-x040",
+      "text": "waiting for exam results",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "challenging",
+      "length": 24,
+      "tags": [
+        "challenging",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x001",
+      "text": "Trojan horse",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 12,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x002",
+      "text": "Achilles heel",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 13,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x003",
+      "text": "Pandora's box",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 13,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x004",
+      "text": "Tower of Babel",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 14,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x005",
+      "text": "Noah's ark",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 10,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x006",
+      "text": "Schrödinger's cat",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 17,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x007",
+      "text": "Möbius strip",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 12,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x008",
+      "text": "Fibonacci spiral",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 16,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x009",
+      "text": "fractal",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 7,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x010",
+      "text": "hologram",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 8,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x011",
+      "text": "particle accelerator",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 20,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x012",
+      "text": "nuclear reactor",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 15,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x013",
+      "text": "wormhole",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 8,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x014",
+      "text": "supernova",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 9,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x015",
+      "text": "asteroid belt",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 13,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x016",
+      "text": "space elevator",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 14,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x017",
+      "text": "Mars colony",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 11,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x018",
+      "text": "geothermal power",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 16,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x019",
+      "text": "tidal energy",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 12,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x020",
+      "text": "carbon cycle",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 12,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x021",
+      "text": "ozone layer",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 11,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x022",
+      "text": "seismic wave",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 12,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x023",
+      "text": "fault line",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 10,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x024",
+      "text": "continental drift",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 17,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x025",
+      "text": "fossil record",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 13,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x026",
+      "text": "cell division",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 13,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x027",
+      "text": "neural network",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 14,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x028",
+      "text": "genetic engineering",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 19,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x029",
+      "text": "blood circulation",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 17,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x030",
+      "text": "periodic table",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 14,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x031",
+      "text": "pendulum",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 8,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x032",
+      "text": "pulley system",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 13,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x033",
+      "text": "hydraulic press",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 15,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x034",
+      "text": "steam engine",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 12,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x035",
+      "text": "sonar",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 5,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x036",
+      "text": "cloud computing",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 15,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x037",
+      "text": "blockchain",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 10,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x038",
+      "text": "satellite navigation",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 20,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x039",
+      "text": "glass ceiling",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 13,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-draw-x040",
+      "text": "house of cards",
+      "categories": [
+        "draw"
+      ],
+      "difficulty": "hard",
+      "length": 14,
+      "tags": [
+        "hard",
+        "draw",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x001",
+      "text": "existentialism",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 14,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x002",
+      "text": "utilitarianism",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 14,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x003",
+      "text": "stoicism",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 8,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x004",
+      "text": "determinism",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 11,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x005",
+      "text": "free will",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 9,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x006",
+      "text": "social contract",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 15,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x007",
+      "text": "separation of powers",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 20,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x008",
+      "text": "diplomatic immunity",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 19,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x009",
+      "text": "civil disobedience",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 18,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x010",
+      "text": "globalization",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 13,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x011",
+      "text": "gentrification",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 14,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x012",
+      "text": "planned obsolescence",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 20,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x013",
+      "text": "greenwashing",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 12,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x014",
+      "text": "monopoly",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 8,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x015",
+      "text": "recession",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 9,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x016",
+      "text": "compound interest",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 17,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x017",
+      "text": "zero-sum game",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 13,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x018",
+      "text": "prisoner's dilemma",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 18,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x019",
+      "text": "Occam's razor",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 13,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x020",
+      "text": "Murphy's law",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 12,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x021",
+      "text": "catch-22",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 8,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x022",
+      "text": "slippery slope",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 14,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x023",
+      "text": "straw man argument",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 18,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x024",
+      "text": "red herring",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 11,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x025",
+      "text": "Pyrrhic victory",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 15,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x026",
+      "text": "devil's advocate",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 16,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x027",
+      "text": "hubris",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 6,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x028",
+      "text": "catharsis",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 9,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x029",
+      "text": "serendipity",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 11,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x030",
+      "text": "epiphany",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 8,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x031",
+      "text": "euphemism",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 9,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x032",
+      "text": "oxymoron",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 8,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x033",
+      "text": "allegory",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 8,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x034",
+      "text": "dramatic irony",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 14,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x035",
+      "text": "unreliable narrator",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 19,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x036",
+      "text": "anachronism",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 11,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x037",
+      "text": "uncanny valley",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 14,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x038",
+      "text": "Turing test",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 11,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x039",
+      "text": "quantum entanglement",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 20,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-explain-x040",
+      "text": "bystander effect",
+      "categories": [
+        "explain"
+      ],
+      "difficulty": "hard",
+      "length": 16,
+      "tags": [
+        "hard",
+        "explain",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x001",
+      "text": "cutting the right wire on a bomb",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 32,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x002",
+      "text": "testifying in court",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 19,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x003",
+      "text": "cross-examining a witness",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 25,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x004",
+      "text": "bidding at an auction",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 21,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x005",
+      "text": "commentating on a football match",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 32,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x006",
+      "text": "performing open-heart surgery",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 29,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x007",
+      "text": "landing a plane in a storm",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 26,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x008",
+      "text": "docking a spaceship",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 19,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x009",
+      "text": "walking on the Moon",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 19,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x010",
+      "text": "restoring an old painting",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 25,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x011",
+      "text": "sculpting a marble statue",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 25,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x012",
+      "text": "blowing glass",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 13,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x013",
+      "text": "shaping a clay pot",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 18,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x014",
+      "text": "taming a lion",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 13,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x015",
+      "text": "charming a snake",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 16,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x016",
+      "text": "fighting a fencing duel",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 23,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x017",
+      "text": "proposing in a crowded restaurant",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 33,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x018",
+      "text": "delivering bad news gently",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 26,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x019",
+      "text": "conceding an election",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 21,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x020",
+      "text": "dodging a journalist's question",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 31,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x021",
+      "text": "giving an acceptance speech",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 27,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x022",
+      "text": "pretending to be a wine expert",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 30,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x023",
+      "text": "solving a Rubik's Cube blindfolded",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 34,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x024",
+      "text": "playing chess against yourself",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 30,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x025",
+      "text": "being hypnotized",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 16,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x026",
+      "text": "mirroring someone's body language",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 33,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x027",
+      "text": "sending a message in Morse code",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 31,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x028",
+      "text": "directing airplanes on a runway",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 31,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x029",
+      "text": "guiding a blindfolded friend",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 28,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x030",
+      "text": "searching for a phone signal",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 28,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x031",
+      "text": "arguing with a navigation app",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 29,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x032",
+      "text": "moving a sofa up a narrow staircase",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 35,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x033",
+      "text": "walking against a hurricane",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 27,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x034",
+      "text": "being the last one picked for a team",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 36,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x035",
+      "text": "realizing your microphone was on",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 32,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x036",
+      "text": "waking up in the wrong century",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 30,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x037",
+      "text": "discovering you are invisible",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 29,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x038",
+      "text": "switching bodies with someone",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 29,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x039",
+      "text": "explaining a meme to your grandparents",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 38,
+      "tags": [
+        "hard",
+        "signal",
+        "original-expansion"
+      ]
+    },
+    {
+      "id": "hard-signal-x040",
+      "text": "keeping a secret from a detective",
+      "categories": [
+        "signal"
+      ],
+      "difficulty": "hard",
+      "length": 33,
       "tags": [
         "hard",
         "signal",
